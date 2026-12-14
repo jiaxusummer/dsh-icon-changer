@@ -11,6 +11,13 @@ DeepSeek Harness 桌面版的**应用图标**切换插件：默认图标 / 自�
 - 每次改前备份、改后逐张比对，对不上自动还原
 - 只支持 Windows 桌面版
 
+## DSH 兼容
+
+支持 DSH `0.2.2-rc.1` 至 `0.3.0-rc.x`（`engines.dsh: >=0.2.2-rc.1 <0.4.0-0`）。
+
+- 0.3.0 起宿主客户端改用 React 19，设置壳拆出 `ui-settings-general`；本插件注册的 `settings.section`、`slots` 以及 `@deepseek-ai/dsh-client-ui-settings` 注入名都不变。
+- 0.3.0-rc.2 上已加载为 active（`dsh.compatibility.dshReleases` 已列入 `0.3.0-rc.2: compatible`）；只支持 Windows 桌面版。
+
 ## 安装
 
 从 npm 装：

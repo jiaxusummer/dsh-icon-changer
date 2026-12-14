@@ -1,6 +1,6 @@
 {
   "name": "dsh-icon-changer",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Change the DeepSeek Harness desktop app icon (window, taskbar, tray): restore the default icon, or use your own image.",
   "license": "MIT",
   "type": "module",
@@ -33,9 +33,10 @@
   ],
   "engines": {
     "node": ">=22.16.0",
-    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+    "dsh": ">=0.2.2-rc.1 <0.4.0-0"
   },
   "dsh": {
+    "manifestVersion": 1,
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
@@ -48,7 +49,9 @@
     "compatibility": {
       "dshReleases": {
         "0.2.2-rc.1": "compatible",
-        "0.2.2-rc.3": "compatible"
+        "0.2.2-rc.3": "compatible",
+        "0.2.2-rc.5": "compatible",
+        "0.3.0-rc.2": "compatible"
       }
     }
   },

@@ -69,7 +69,7 @@ exe 是用 Win32 的 `BeginUpdateResource` / `UpdateResource` / `EndUpdateResour
 - 后台不是直接 `spawn('powershell.exe', ...)`：Node 的 `detached: true` 在 Windows 会带 `DETACHED_PROCESS`，powershell 拿不到控制台，秒退（exit 0，日志都不写）。现在的做法是写一个 UTF-16LE 的 `launch.vbs`，用 `wscript` 当跳板，VBS 里 `sh.Run "... powershell.exe ...", 0, False` 以隐藏窗口拉起。wscript 是 GUI 进程、没有控制台，powershell 才能活得比 DSH 久。
 - `assets/helper/apply.ps1` 必须存成 **UTF-8 with BOM**。PowerShell 5.1 读无 BOM 的 .ps1 会按 GBK 解，中文注释/字符串一乱，整个脚本直接解析失败（报“缺少 }”之类），而且退出码是 1、什么都不写。改完用 Parser 验一遍。
 - 判断“现在用的是哪套”靠的是 exe 图标逐张 SHA-256 对比，不是文件时间或配置。DSH 升级换 exe 后会自动不在内置的几套里，这是对的。
-- 排版/字号/按钮状态/特别告知的规则见 `DSH_HOME\worlds\default\room\爸爸的工作室\_规范\插件规范.md`（在 DSH 家里，不随插件发布）。
+- 排版/字号/按钮状态/特别告知的规则见 `DSH_HOME\work\作坊\项目\爸爸的工作室\_规范\插件规范.md`（在 DSH 家里，不随插件发布）。
 
 ## 应急
 
